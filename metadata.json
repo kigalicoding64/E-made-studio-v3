@@ -1,0 +1,6 @@
+{
+  "name": "E-film Production",
+  "description": "An AI-powered professional film production engine for high-resolution cinematic video generation, long video layout timelines, AI narrator voice-over synthesizers, and intelligent narrative pacing controllers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
